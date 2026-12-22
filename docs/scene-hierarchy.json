@@ -1,0 +1,1672 @@
+{
+    "universeId":  10791886407,
+    "version":  98,
+    "project":  "Backstage Couture (Кутюр за кулисами)",
+    "placeId":  109168746538519,
+    "services":  {
+                     "RunwayZone":  {
+                                        "children":  [
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  29,
+                                                                                  "name":  "RunwayPolish",
+                                                                                  "className":  "Folder"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  177,
+                                                                                  "name":  "GallerySeating",
+                                                                                  "className":  "Folder"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  20,
+                                                                                  "name":  "CeilingCoffers",
+                                                                                  "className":  "Folder"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  46,
+                                                                                  "name":  "GlassCurtain",
+                                                                                  "className":  "Folder"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  50,
+                                                                                  "name":  "VolumetricBeams",
+                                                                                  "className":  "Folder"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  1891,
+                                                                                  "name":  "Kit_TOKYO",
+                                                                                  "className":  "Folder"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  7,
+                                                                                  "name":  "StageLEDScreen",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "Bleacher_R_Trim",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  7,
+                                                                                  "name":  "SideLED_R",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "Bleacher_R_Back",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "GalleryPortal_GoldR",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  9,
+                                                                                  "name":  "HallOfFameBoard",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "WalkBorder_L",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "Bleacher_L_Trim",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "HallFloor",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  1,
+                                                                                  "name":  "PortalBackWash",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "WalkBorder_B",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "WalkBorder_R",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "WalkBorder_F",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  2,
+                                                                                  "name":  "JudgePlate_1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  1,
+                                                                                  "name":  "HallAmb",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "Bleacher_L_Back",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  7,
+                                                                                  "name":  "SideLED_L",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "JudgesDeskBase",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "JudgesDeskGlass",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "PosePlatform",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "JudgesDeskFrontGlass",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  2,
+                                                                                  "name":  "JudgePlate_2",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CatGoldTrim_1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  2,
+                                                                                  "name":  "JudgePlate_3",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CatGlass_-1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "JudgesDeskSideR",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CatGoldTrim_-1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "JudgesDeskSideL",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "PoseSubDeck",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CatGlass_1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "EdgeNeon",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CatGlassCap_1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "JudgesDeskNeon",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "EdgeNeon",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CatGlassCap_-1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "GalleryPortal_L",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "GalleryPortal_Top",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "HallCeiling",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "GalleryPortal_GoldL",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "InlayTick_16",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "GalleryPortal_GoldT",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "InlayTick_4",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "InlayTick_10",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "GalleryPortal_R",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "InlayTick_-2",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "InlayTick_-8",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "PoseFrontGold",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "EdgeNeon",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "CenterInlay",
+                                                                                  "className":  "Part"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  2306,
+                                                             "name":  "RunwayDecor",
+                                                             "className":  "Folder"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  1,
+                                                                                  "name":  "FinalePoseKey",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  1,
+                                                                                  "name":  "HeroRunwayKey",
+                                                                                  "className":  "Part"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  4,
+                                                             "name":  "BacklightRig",
+                                                             "className":  "Folder"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  247,
+                                                                                  "name":  "Guest_5",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_20",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  254,
+                                                                                  "name":  "Judge_2",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  256,
+                                                                                  "name":  "Judge_3",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_4",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  246,
+                                                                                  "name":  "Guest_9",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_2",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_10",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_8",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_15",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  237,
+                                                                                  "name":  "Guest_19",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  246,
+                                                                                  "name":  "Press_2",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  244,
+                                                                                  "name":  "Guest_22",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  247,
+                                                                                  "name":  "Guest_18",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_17",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  256,
+                                                                                  "name":  "Judge_1",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  237,
+                                                                                  "name":  "Guest_13",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  247,
+                                                                                  "name":  "Guest_14",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  236,
+                                                                                  "name":  "Guest_3",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  244,
+                                                                                  "name":  "Press_1",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  237,
+                                                                                  "name":  "Guest_16",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  238,
+                                                                                  "name":  "Guest_7",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_21",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_11",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  237,
+                                                                                  "name":  "Guest_6",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  239,
+                                                                                  "name":  "Guest_12",
+                                                                                  "className":  "Model"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  247,
+                                                                                  "name":  "Guest_1",
+                                                                                  "className":  "Model"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  6573,
+                                                             "name":  "Audience",
+                                                             "className":  "Folder"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  308,
+                                                                                  "name":  "MenuShowcaseRig",
+                                                                                  "className":  "Model"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  309,
+                                                             "name":  "MenuShowcase",
+                                                             "className":  "Folder"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  2,
+                                                                                  "name":  "SkyFXPart",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  1,
+                                                                                  "name":  "FogPart",
+                                                                                  "className":  "Part"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  5,
+                                                             "name":  "ThemeFX",
+                                                             "className":  "Folder"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  4,
+                                                                                  "name":  "Step_1",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  4,
+                                                                                  "name":  "Step_3",
+                                                                                  "className":  "Part"
+                                                                              },
+                                                                              {
+                                                                                  "descendantCount":  4,
+                                                                                  "name":  "Step_2",
+                                                                                  "className":  "Part"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  15,
+                                                             "name":  "Top3Podium",
+                                                             "className":  "Folder"
+                                                         },
+                                                         {
+                                                             "descendantCount":  0,
+                                                             "name":  "RunwayEnd",
+                                                             "className":  "Part"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "PetalBurst",
+                                                                                  "className":  "ParticleEmitter"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  1,
+                                                             "name":  "FinalePetals",
+                                                             "className":  "Part"
+                                                         },
+                                                         {
+                                                             "descendantCount":  0,
+                                                             "name":  "RunwayStart",
+                                                             "className":  "Part"
+                                                         },
+                                                         {
+                                                             "descendantCount":  0,
+                                                             "name":  "RunwayFloor",
+                                                             "className":  "Part"
+                                                         },
+                                                         {
+                                                             "descendantCount":  0,
+                                                             "name":  "RunwaySubDeck",
+                                                             "className":  "Part"
+                                                         },
+                                                         {
+                                                             "children":  [
+                                                                              {
+                                                                                  "descendantCount":  0,
+                                                                                  "name":  "SpotLight",
+                                                                                  "className":  "SpotLight"
+                                                                              }
+                                                                          ],
+                                                             "descendantCount":  1,
+                                                             "name":  "MenuPortraitLight",
+                                                             "className":  "Part"
+                                                         }
+                                                     ],
+                                        "descendantCount":  9226,
+                                        "name":  "RunwayZone",
+                                        "className":  "Folder"
+                                    },
+                     "BackstageStudio":  {
+                                             "children":  [
+                                                              {
+                                                                  "descendantCount":  0,
+                                                                  "name":  "ActiveModels",
+                                                                  "className":  "Folder"
+                                                              },
+                                                              {
+                                                                  "children":  [
+                                                                                   {
+                                                                                       "descendantCount":  71,
+                                                                                       "name":  "Architecture",
+                                                                                       "className":  "Folder"
+                                                                                   },
+                                                                                   {
+                                                                                       "descendantCount":  6,
+                                                                                       "name":  "TurntablePlinth",
+                                                                                       "className":  "Folder"
+                                                                                   },
+                                                                                   {
+                                                                                       "descendantCount":  116,
+                                                                                       "name":  "VanityWall",
+                                                                                       "className":  "Folder"
+                                                                                   },
+                                                                                   {
+                                                                                       "descendantCount":  215,
+                                                                                       "name":  "GarmentRacks",
+                                                                                       "className":  "Folder"
+                                                                                   },
+                                                                                   {
+                                                                                       "descendantCount":  20,
+                                                                                       "name":  "SkylineWindow",
+                                                                                       "className":  "Folder"
+                                                                                   },
+                                                                                   {
+                                                                                       "descendantCount":  70,
+                                                                                       "name":  "AtelierFurniture",
+                                                                                       "className":  "Folder"
+                                                                                   },
+                                                                                   {
+                                                                                       "descendantCount":  153,
+                                                                                       "name":  "FrontWallSuite",
+                                                                                       "className":  "Folder"
+                                                                                   }
+                                                                               ],
+                                                                  "descendantCount":  658,
+                                                                  "name":  "StudioDecor",
+                                                                  "className":  "Folder"
+                                                              },
+                                                              {
+                                                                  "descendantCount":  0,
+                                                                  "name":  "MenuCam_End",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "children":  [
+                                                                                   {
+                                                                                       "descendantCount":  0,
+                                                                                       "name":  "PointLight",
+                                                                                       "className":  "PointLight"
+                                                                                   }
+                                                                               ],
+                                                                  "descendantCount":  1,
+                                                                  "name":  "FloorBounceLight",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "children":  [
+                                                                                   {
+                                                                                       "descendantCount":  0,
+                                                                                       "name":  "PointLight",
+                                                                                       "className":  "PointLight"
+                                                                                   }
+                                                                               ],
+                                                                  "descendantCount":  1,
+                                                                  "name":  "RoomFillLight",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "descendantCount":  0,
+                                                                  "name":  "MenuCam_Start",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "children":  [
+                                                                                   {
+                                                                                       "descendantCount":  0,
+                                                                                       "name":  "SpotLight",
+                                                                                       "className":  "SpotLight"
+                                                                                   }
+                                                                               ],
+                                                                  "descendantCount":  1,
+                                                                  "name":  "RimLightPart",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "children":  [
+                                                                                   {
+                                                                                       "descendantCount":  0,
+                                                                                       "name":  "SpotLight",
+                                                                                       "className":  "SpotLight"
+                                                                                   }
+                                                                               ],
+                                                                  "descendantCount":  1,
+                                                                  "name":  "KeyLightPart",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "children":  [
+                                                                                   {
+                                                                                       "descendantCount":  0,
+                                                                                       "name":  "SpotLight",
+                                                                                       "className":  "SpotLight"
+                                                                                   }
+                                                                               ],
+                                                                  "descendantCount":  1,
+                                                                  "name":  "LavenderFillPart",
+                                                                  "className":  "Part"
+                                                              },
+                                                              {
+                                                                  "descendantCount":  0,
+                                                                  "name":  "ModelSeat",
+                                                                  "className":  "Part"
+                                                              }
+                                                          ],
+                                             "descendantCount":  673,
+                                             "name":  "BackstageStudio",
+                                             "className":  "Folder"
+                                         },
+                     "Lighting":  {
+                                      "children":  [
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "SunRays",
+                                                           "className":  "SunRaysEffect"
+                                                       },
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "PortraitDOF",
+                                                           "className":  "DepthOfFieldEffect"
+                                                       },
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "EditorialCC",
+                                                           "className":  "ColorCorrectionEffect"
+                                                       },
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "EditorialBloom",
+                                                           "className":  "BloomEffect"
+                                                       },
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "StudioAtmosphere",
+                                                           "className":  "Atmosphere"
+                                                       },
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "EditorialSky",
+                                                           "className":  "Sky"
+                                                       },
+                                                       {
+                                                           "descendantCount":  0,
+                                                           "name":  "Eerie Foggy Clouds Sky",
+                                                           "className":  "Sky"
+                                                       }
+                                                   ],
+                                      "descendantCount":  7,
+                                      "name":  "Lighting",
+                                      "className":  "Lighting"
+                                  },
+                     "Remotes":  {
+                                     "children":  [
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "StartSession",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "ReturnToMenu",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "EquipAsset",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "CustomizeBody",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "RotateModel",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "ResetModel",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "RandomizeLook",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "SubmitLook",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "NextRoundRequest",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "StateSync",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "RunwayReveal",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "SearchCatalog",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "GetProgression",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "ClaimDaily",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "ClaimQuest",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "BuyStoreItem",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "RunwayShowEvent",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "BuyStitchItem",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "EquipStitchItem",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "UseRoundBoost",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "StartOnlineShow",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "CastRunwayVote",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "OnlineShowSync",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "SendRunwayReaction",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "LookbookAction",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "GetLeaderboard",
+                                                          "className":  "RemoteFunction"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "SetMenuShowcaseMode",
+                                                          "className":  "RemoteEvent"
+                                                      },
+                                                      {
+                                                          "descendantCount":  0,
+                                                          "name":  "SubmitRunwayQTE",
+                                                          "className":  "RemoteEvent"
+                                                      }
+                                                  ],
+                                     "descendantCount":  28,
+                                     "name":  "Remotes",
+                                     "className":  "Folder"
+                                 },
+                     "VenueKits":  {
+                                       "children":  [
+                                                        {
+                                                            "children":  [
+                                                                             {
+                                                                                 "descendantCount":  202,
+                                                                                 "name":  "Seating_PARIS",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  142,
+                                                                                 "name":  "_ParisUpgrade",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  6,
+                                                                                 "name":  "_ParisPlants",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BackAlcove",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColBase_57",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColShaft_57",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColCap_57",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColBase_62.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColShaft_62.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColCap_62.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColBase_77.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColShaft_77.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColCap_77.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColBase_83",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColShaft_83",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ColCap_83",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Entablature",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EntGoldTrim",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRod_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRing1_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanGlow_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRing2_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanDrop_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRod_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRing1_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanGlow_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRing2_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanDrop_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRod_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRing1_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanGlow_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanRing2_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChanDrop_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnPlinth_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnRim_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnPlinth_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnRim_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "HaussGold_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Hauss_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnPlinth_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnRim_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "HaussGold_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Hauss_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnPlinth_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "UrnRim_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "HaussGold_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Hauss_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ParisPool",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ParisPoolRim",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ParisPoolGold",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelLeg",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelLeg",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelLeg",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelLeg",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelDeck1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelDeck2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "EiffelSpire",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Arc_L",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Arc_R",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Arc_Top",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Arc_Glow",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Hauss_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "HaussGold_1",
+                                                                                 "className":  "Part"
+                                                                             }
+                                                                         ],
+                                                            "descendantCount":  413,
+                                                            "name":  "Kit_PARIS",
+                                                            "className":  "Folder"
+                                                        },
+                                                        {
+                                                            "children":  [
+                                                                             {
+                                                                                 "descendantCount":  110,
+                                                                                 "name":  "Seating_MILAN",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  36,
+                                                                                 "name":  "_MilanUpgrade",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BackAlcove",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Brut_L",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Brut_R",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Brut_Top",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "LaserBlade_63.6",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "LaserBlade_76.4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "LaserTop",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeBar_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeNeon_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeBar_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeNeon_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeBar_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeNeon_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MPlinth_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MPlinth_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MPlinth_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpireEdge_5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MPlinth_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpire_5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromePool",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ChromeEdge",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpire_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpireEdge_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpire_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpireEdge_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpire_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpireEdge_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpire_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "MSpireEdge_4",
+                                                                                 "className":  "Part"
+                                                                             }
+                                                                         ],
+                                                            "descendantCount":  177,
+                                                            "name":  "Kit_MILAN",
+                                                            "className":  "Folder"
+                                                        },
+                                                        {
+                                                            "children":  [
+                                                                             {
+                                                                                 "descendantCount":  65,
+                                                                                 "name":  "_CathedralUpgrade",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  74,
+                                                                                 "name":  "Seating_CATHEDRAL",
+                                                                                 "className":  "Folder"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BackAlcove",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Buttress_57.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ButGold_57.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Buttress_62.6",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ButGold_62.6",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Buttress_77.4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ButGold_77.4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Buttress_82.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "ButGold_82.5",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CathTop",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "RoseWindow",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "RoseRim",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Banner_1_-1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BannerRod_1_-1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Banner_1_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BannerRod_1_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Banner_2_-1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BannerRod_2_-1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Banner_2_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BannerRod_2_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Banner_3_-1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BannerRod_3_-1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Banner_3_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BannerRod_3_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandBase_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandPole_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandArm_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_1_-1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  1,
+                                                                                 "name":  "Flame_1_0",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_1_1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandBase_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandPole_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandArm_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_2_-1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  1,
+                                                                                 "name":  "Flame_2_0",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_2_1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandBase_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandPole_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandArm_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_3_-1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  1,
+                                                                                 "name":  "Flame_3_0",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_3_1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandBase_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandPole_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CandArm_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_4_-1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  1,
+                                                                                 "name":  "Flame_4_0",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "Flame_4_1.2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CathPool",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "CathEdge",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "BloodMoon",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpire_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpireTop_1",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpire_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpireTop_2",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpire_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpireTop_3",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpire_4",
+                                                                                 "className":  "Part"
+                                                                             },
+                                                                             {
+                                                                                 "descendantCount":  0,
+                                                                                 "name":  "GSpireTop_4",
+                                                                                 "className":  "Part"
+                                                                             }
+                                                                         ],
+                                                            "descendantCount":  204,
+                                                            "name":  "Kit_CATHEDRAL",
+                                                            "className":  "Folder"
+                                                        }
+                                                    ],
+                                       "descendantCount":  797,
+                                       "name":  "VenueKits",
+                                       "className":  "Folder"
+                                   }
+                 }
+}

@@ -1,0 +1,13 @@
+# Roblox Studio & temp files
+*.rbxl.lock
+*.rbxlx.lock
+*.tmp
+*.log
+
+# Large generated audio binaries
+*.wav
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
